@@ -1,0 +1,4 @@
+URL: https://samira-portfolio.page.gd/
+Commit: v1.0
+Test credentials: not required
+Known limitations: static portfolio with external contact links.

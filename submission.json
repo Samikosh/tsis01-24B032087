@@ -1,0 +1,19 @@
+{
+  "student_id": "24B032087",
+  "full_name": "Samira Urmanova",
+  "group": null,
+  "site_url": "https://samira-portfolio.page.gd/",
+  "repo_url": "https://github.com/Samikosh/tsis01-24B032087",
+  "release_tag": "v1.0",
+  "vibe_platform": "ChatGPT (Codex Work Mode)",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "Teacher review follows submission."
+  ]
+}

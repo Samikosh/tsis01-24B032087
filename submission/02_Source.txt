@@ -1,0 +1,3 @@
+Repository: https://github.com/Samikosh/tsis01-24B032087
+Current source and documentation: included in this ZIP under src/, docs/ and ai/.
+Open src/index.html or serve src/ with python -m http.server --directory src 8000.

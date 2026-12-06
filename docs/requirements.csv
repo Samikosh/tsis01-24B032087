@@ -1,0 +1,27 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Introduce Samira,high,1
+FR-02,FR,,Display education,high,1
+FR-03,FR,,Display coursework,high,1
+FR-04,FR,,Show five personal interests,high,1
+FR-05,FR,,Show three projects,high,1
+FR-06,FR,,Show future plans,high,1
+FR-07,FR,,Provide public GitHub contact,high,1
+FR-08,FR,,Explain local browser storage,high,1
+NFR-01,NFR,,Support three languages,high,2
+NFR-02,NFR,,Support narrow screens,high,2
+NFR-03,NFR,,Show keyboard focus,high,2
+NFR-04,NFR,,Use HTTPS for external links,high,2
+NFR-05,NFR,,Exclude unnecessary private data,high,2
+NFR-06,NFR,,Run as a static site,high,2
+US-01,US,FR-01,As a visitor I want to access eight required sections,high,2
+AC-01,AC,US-01,"Given the portfolio, when I inspect the relevant section, then I can find eight required sections",high,2
+US-02,US,FR-05,As a visitor I want to access three project cards,high,2
+AC-02,AC,US-02,"Given the portfolio, when I inspect the relevant section, then I can find three project cards",high,2
+US-03,US,FR-04,As a visitor I want to access five interest motifs,high,2
+AC-03,AC,US-03,"Given the portfolio, when I inspect the relevant section, then I can find five interest motifs",high,2
+US-04,US,NFR-01,As a visitor I want to access three language controls,high,2
+AC-04,AC,US-04,"Given the portfolio, when I inspect the relevant section, then I can find three language controls",high,2
+US-05,US,FR-07,As a visitor I want to access public github link,high,2
+AC-05,AC,US-05,"Given the portfolio, when I inspect the relevant section, then I can find public github link",high,2
+US-06,US,FR-08,As a visitor I want to access privacy explanation,high,2
+AC-06,AC,US-06,"Given the portfolio, when I inspect the relevant section, then I can find privacy explanation",high,2

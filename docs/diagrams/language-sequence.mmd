@@ -1,0 +1,7 @@
+sequenceDiagram
+ actor Visitor
+ participant Site
+ participant Browser
+ Visitor->>Site: Select language
+ Site->>Site: Update copy and document language
+ Site->>Browser: Save preference
